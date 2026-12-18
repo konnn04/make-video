@@ -40,8 +40,8 @@ npm run dev        # http://localhost:3000
 ## Deploy (GitHub Pages)
 
 1. Đẩy code lên nhánh `main`.
-2. Vào **Settings → Pages → Source: GitHub Actions**.
-3. Workflow [`deploy.yml`](.github/workflows/deploy.yml) tự build và publish tại `https://<user>.github.io/<repo>/`.
+2. Workflow tự đẩy bản build lên nhánh `gh-pages`. Lần đầu: **Settings → Pages → Source: Deploy from a branch → `gh-pages` / `(root)`**.
+3. [`deploy.yml`](.github/workflows/deploy.yml) build và publish tại `https://<user>.github.io/<repo>/`.
 
 [`ci.yml`](.github/workflows/ci.yml) chạy typecheck, lint, test, build cho mỗi push/PR. Khi build ở thư mục con, đặt biến `VITE_BASE=/<repo>/` (workflow đã làm sẵn).
 
