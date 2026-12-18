@@ -1,0 +1,6 @@
+{
+  "name": "TemplateStudio",
+  "description": "Trình chỉnh sửa video theo mẫu chạy hoàn toàn trên trình duyệt với WebGL và WebCodecs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
